@@ -918,3 +918,5 @@ come say hi at [@5aitec](https://x.com/5aitec) or [5aitec.com](https://5aitec.co
 *part of the [GitHub Run](https://github.com/saitec/github-run): one fix, one insight, every day.*
 
 </div>
+
+**Guides:** [How to change something](CONTRIBUTING.md) · [notes for agents](AGENTS.md) · [whose work we use](THIRD-PARTY.md)
