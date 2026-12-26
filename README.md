@@ -27,6 +27,8 @@
 
 ### *a collection of resources and research material to aid engineering undergraduates.*
 
+**Hosted version:** https://saitec.github.io/Open-Source-College-Project/
+
 **pushed: may 2016 · revived: november 2026 · from scrapers to research agents**
 
 *a [GitHub Run](https://github.com/saitec/github-run) revival by [sai](https://5aitec.com)*
